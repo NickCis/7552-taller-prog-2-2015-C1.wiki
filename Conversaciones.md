@@ -2,4 +2,4 @@ Nodo relacionado a las conversaciones (grupales). Desde este nodo y sus subnodos
 
 El nodo `/conversation/{conversation-id}` representa una conversación. 
 
-**TODO:** Las conversaciones de grupo no son algo que esta puesto en el enunciado. Si hay tiempo habría que definirlas e implementarlas.
+> **TODO:** Las conversaciones de grupo no son algo que esta puesto en el enunciado. Si hay tiempo habría que definirlas e implementarlas.
