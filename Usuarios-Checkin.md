@@ -1,13 +1,13 @@
 `/user/{user-name}/checkin`
 
-### Lectura
+## Lectura
 
 ```
 GET /user/{user-name}/checkin HTTP/1.1
 Host: {HOST}
 ```
 
-#### Retorno
+### Respuesta
 
 ```
 HTTP/1.1 200 OK
@@ -19,7 +19,7 @@ HTTP/1.1 200 OK
 }
 ```
 
-### Escritura
+## Escritura
 
 Este nodo solo puede ser accedido en modo escritura por el usuario al que pertenezca el nodo.
 
@@ -28,7 +28,7 @@ Este nodo solo puede ser accedido en modo escritura por el usuario al que perten
 * `longitude`: [number] longitud
 * `name`: [string] *opcional* Nombre del lugar
 
-#### Respuesta
+### Respuesta
 
 ```
 HTTP/1.1 201 CREATED
