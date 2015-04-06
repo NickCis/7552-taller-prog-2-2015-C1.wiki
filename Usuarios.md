@@ -3,7 +3,7 @@ Desde este nodo y sus subnodos se realizaran todas las acciones relacionadas con
 * `/user/{user-name}`: Representa a un usuario.
 * `/user/me`: Representa al usuario conectado, es un alias, a `/user/{user-name}` utilizando el `{user-name}` del usuario actual.
 
-''Nota:'' Todas las llamadas requieren de su `access_token` correspondiente!.
+**Nota:** Todas las llamadas requieren de su `access_token` correspondiente!.
 
 Existen los siguientes subnodos:
 * `/user/{user-name}/profile`: [[Perfil|Usuarios-Perfil]]
