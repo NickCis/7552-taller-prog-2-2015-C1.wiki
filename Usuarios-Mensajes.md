@@ -8,7 +8,7 @@ Host: {HOST}
 ```
 
 ### Parámetros
-* `limit`: [number] *opcional* Cantidad máxima de mensajes a recibir
+* `limit`: [number] *opcional* Cantidad máxima de mensajes a recibir (Defecto: `20`)
 * `last_id`: [string] *opcional* Traer mensajes anteriores al identificador especificado
 * `last_time`: [epoch] *opcional* Traer mensajes anteriores al tiempo especificado 
 * `find_message`: [string] *opcional* Buscar mensajes que contengan esta cadena de texto
@@ -34,6 +34,9 @@ HTTP/1.1 200 OK
   ]
 }
 ```
+
+El orden de la lista de mensajes es en `time` creciente. El primero de la lista es un mensaje cuyo `time` es mayor o igual al segundo y asi sucesivamente. Es decir, que los mensajes van del más nuevo al más viejo.
+
 **Nota:** `file` y `file_type` son opcionales, podrian no estar en algunos o en todos los mensajes.
 
 ## Escritura
