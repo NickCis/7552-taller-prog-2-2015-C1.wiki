@@ -4,4 +4,6 @@
   * [[Conversaciones|Conversaciones]]
   * [[Usuarios|Usuarios]]
     * [[Perfil|Usuarios-Perfil]]
+    * [[Avatar|Usuarios-Avatar]]
+    * [[Checkin|Usuarios-Checkin]]
 * [[Manejo de errores|Manejo-de-errores]]
