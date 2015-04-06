@@ -35,7 +35,7 @@ HTTP/1.1 200 OK
 }
 ```
 
-El orden de la lista de mensajes es en `time` creciente. El primero de la lista es un mensaje cuyo `time` es mayor o igual al segundo y asi sucesivamente. Es decir, que los mensajes van del más nuevo al más viejo.
+El orden de la lista de mensajes es en `time` creciente. El primero de la lista es un mensaje cuyo `time` es mayor o igual al segundo y asi sucesivamente. Es decir, los mensajes van del más nuevo al más viejo.
 
 **Nota:** `file` y `file_type` son opcionales, podrian no estar en algunos o en todos los mensajes.
 
