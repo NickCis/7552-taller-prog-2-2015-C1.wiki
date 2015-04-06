@@ -48,9 +48,16 @@ nickname=apodo&status=mi+estado
 ```
 
 #### Parámetros
-* `nickname`: [string] 'opcional' Apodo a usar
-* `online`: [bool] 'opcional' `true` para conectado, `false` para desconectado
-* `status`: [string] 'opcional' Estado del usuario
+* `nickname`: [string] *opcional* Apodo a usar
+* `online`: [bool] *opcional* `true` para conectado, `false` para desconectado
+* `status`: [string] *opcional* Estado del usuario
+
+#### Respuesta
+
+HTTP/1.1 201 CREATED
+{
+  "success": true
+}
 
 ## Avatar: `/user/{user-name}/avatar`
 
