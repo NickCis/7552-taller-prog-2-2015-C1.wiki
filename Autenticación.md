@@ -8,8 +8,8 @@ Nodo relacionado con la (des)autenticacíon.
 
 ### Parametros
 
-* ´user´ : Nombre de usuario
-* ´pass´ : Contraseña
+* `user` : Nombre de usuario
+* `pass` : Contraseña
 
 ### Retorno
 
