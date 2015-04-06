@@ -6,8 +6,6 @@ Subnodos:
 
 ''Nota:'' Todas las llamadas requieren de su `access_token` correspondiente!.
 
-# `/user/{user-name}`
-
 ## Perfil: `/user/{user-name}/profile
 
 ### Lectura
