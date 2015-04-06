@@ -56,10 +56,12 @@ nickname=apodo&status=mi+estado
 
 #### Respuesta
 
+```
 HTTP/1.1 201 CREATED
 {
   "success": true
 }
+```
 
 ## Avatar
 
@@ -80,3 +82,17 @@ HTTP/1.1 200 OK
 ```
 
 ### Escritura
+
+Este nodo solo puede ser accedido en modo escritura por el usuario al que pertenezca el nodo. La imágen se debera mandar en `POST` usando `multipart/form-data`. **TODO:** Limitaciones de tamaño y formato de imágen.
+
+#### Parámetros
+* `avatar`: Imágen a usar de avatar
+
+#### Respuesta
+
+```
+HTTP/1.1 201 CREATED
+{
+  "success": true
+}
+```
