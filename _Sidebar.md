@@ -1,5 +1,5 @@
 * [[Home|Home]]
-* [[Referncia de la API|Referencia]]
+* [[Referencia de la API|Referencia]]
   * [[Autenticación|Autenticación]]
   * [[Conversaciones|Conversaciones]]
   * [[Usuarios|Usuarios]]
