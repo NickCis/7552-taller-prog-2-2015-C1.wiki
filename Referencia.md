@@ -1,6 +1,6 @@
-Esta es una lista de los nodos raiz. A traves de estos nodos se puede acceder a toda la información de la plataforma.
+Esta es una lista de los nodos raíz. A traves de estos nodos se puede acceder a toda la información de la plataforma.
 
-## Nodos
+## Nodos raíz
 
 * `/auth` : [[Autenticación|Autenticación]]
 * `/conversation` : [[Conversaciones|Conversaciones]]
