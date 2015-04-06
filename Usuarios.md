@@ -6,7 +6,7 @@ Subnodos:
 
 ''Nota:'' Todas las llamadas requieren de su `access_token` correspondiente!.
 
-## Perfil: `/user/{user-name}/profile
+## Perfil: `/user/{user-name}/profile`
 
 ### Lectura
 
@@ -30,7 +30,7 @@ HTTP/1.1 200 OK
 }
 ```
 
-## Avatar: `/user/{user-name}/avatar
+## Avatar: `/user/{user-name}/avatar`
 
 ### Lectura
 
