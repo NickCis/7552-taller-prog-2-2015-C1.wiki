@@ -54,10 +54,10 @@ Cuando se envien archivos binarios, se deberá mandar en `POST` usando `multipar
 > **TODO:** Definir limitaciones de los archivos
 
 ### Parámetros
-* `message`: Mensaje a enviar
-* `random_id`: Identificador aleatorio usado para prevenir el reenvio de mensajes.
-* `file`: Archivo a enviar
-* `file_type`: MIME type del archivo enviado
+* `message`: [string] Mensaje a enviar
+* `random_id`: [string] Identificador aleatorio usado para prevenir el reenvio de mensajes.
+* `file`: [binary] *opcional* Archivo a enviar
+* `file_type`: [string] *opcional* MIME type del archivo enviado
 
 ### Respuesta
 
