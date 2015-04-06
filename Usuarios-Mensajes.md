@@ -37,15 +37,31 @@ HTTP/1.1 200 OK
 **Nota:** `file` y `file_type` son opcionales, podrian no estar en algunos o en todos los mensajes.
 
 ## Escritura
+Este nodo se usará para enviar mensajes al usuario.
+
+```
+POST /user/{user-name}/messages HTTP/1.1
+Host: {HOST}
+
+message=este+es+un+lindo+mensaje&random_id=456789411254785
+```
+
+Cuando se envien archivos binarios, se deberá mandar en `POST` usando `multipart/form-data`
+
+> **TODO:** Definir limitaciones de los archivos
 
 ### Parámetros
-* `avatar`: Imágen a usar de avatar
+* `message`: Mensaje a enviar
+* `random_id`: Identificador aleatorio usado para prevenir el reenvio de mensajes.
+* `file`: Archivo a enviar
+* `file_type`: MIME type del archivo enviado
 
 ### Respuesta
 
 ```
 HTTP/1.1 201 CREATED
 {
-  "success": true
+  "id": [string] Identificador del mensaje
+  "time": [epoch] Fecha del mensaje
 }
 ```
