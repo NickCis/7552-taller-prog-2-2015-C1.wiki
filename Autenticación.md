@@ -13,6 +13,7 @@ Nodo relacionado con la (des)autenticacíon.
 
 ### Retorno
 
+    HTTP/1.1 201 CREATED
     {
       "access_token": [string] token de acceso a usar en la api
     }
@@ -24,6 +25,7 @@ Nodo relacionado con la (des)autenticacíon.
 
 ### Retorno
 
+    HTTP/1.1 200 OK
     {
       "success": true
     }
