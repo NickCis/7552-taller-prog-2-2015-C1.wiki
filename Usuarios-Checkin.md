@@ -23,6 +23,13 @@ HTTP/1.1 200 OK
 
 Este nodo solo puede ser accedido en modo escritura por el usuario al que pertenezca el nodo.
 
+```
+POST /user/{user-name}/checkin HTTP/1.1
+Host: {HOST}
+
+latitude=22.5&longitude=44.1&name=Casa+de+Juan
+```
+
 #### Parámetros
 * `latitude`: [number] latitud
 * `longitude`: [number] longitud
