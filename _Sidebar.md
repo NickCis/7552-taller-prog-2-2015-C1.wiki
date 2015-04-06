@@ -6,4 +6,5 @@
     * [[Perfil|Usuarios-Perfil]]
     * [[Avatar|Usuarios-Avatar]]
     * [[Checkin|Usuarios-Checkin]]
+    * [[Mensajes|Usuarios-Mensajes]]
 * [[Manejo de errores|Manejo-de-errores]]
