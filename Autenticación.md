@@ -11,7 +11,7 @@ Nodo relacionado con la (des)autenticacíon.
 * `user` : Nombre de usuario
 * `pass` : Contraseña
 
-### Retorno
+### Respuesta
 
     HTTP/1.1 201 CREATED
     {
@@ -23,7 +23,7 @@ Nodo relacionado con la (des)autenticacíon.
     DELETE /auth/{access_token} HTTP/1.1
     Host: <HOST>
 
-### Retorno
+### Respuesta
 
     HTTP/1.1 200 OK
     {
