@@ -6,6 +6,7 @@ Esta es una lista de los nodos raíz. A traves de estos nodos se puede acceder a
 * `/conversation` : [[Conversaciones|Conversaciones]]
 * `/user` : [[Usuarios|Usuarios]]
 * `/notification` : [[Notificaciones|Notificaciones]]
+* `/singup` : [[Registro|Registro]]
 
 ## Escritura en nodos
 
