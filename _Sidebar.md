@@ -7,5 +7,6 @@
     * [[Avatar|Usuarios-Avatar]]
     * [[Checkin|Usuarios-Checkin]]
     * [[Mensajes|Usuarios-Mensajes]]
+  * [[Notificaciones|Notificaciones]]
   * [[Registro|Registro]]
 * [[Manejo de errores|Manejo-de-errores]]
