@@ -8,6 +8,7 @@ Las respuestas a la API devolverán los siguientes codigos de estado para inform
 * `401`: Cuando se intenta acceder a contenido que requiere autenticación sin suministrar un ´access_token´ o con uno inválido.
 * `403`: Cuando se intenta acceder a contenido que el usuario del ´access_token´ sumistrado no puede ver.
 * `404`: Cuando se intenta acceder a contenido que no existe.
+* `405`: Cuando se hace un pedido a un endpoint con un metodo de HTTP que no corresponde. Por ej: le pedi a un endpoint por `GET` y este no lo implementa.
 
 ## Respuestas de error
 
