@@ -57,7 +57,7 @@ Los `type`s posibles son:
 }
 ```
 
-El contenido de `data` es el mismo que el de un [[Usuarios Mensajes#respuesta|Mensaje]].
+El contenido de `data` es el mismo que el de un [[Mensaje|Usuarios Mensajes#respuesta]].
 
 ### `type=ack`
 ```
