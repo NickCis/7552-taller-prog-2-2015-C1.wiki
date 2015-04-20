@@ -1,4 +1,5 @@
 * [[Home|Home]]
+# Rest
 * [[Referencia de la API|Referencia]]
   * [[Autenticación|Autenticación]]
   * [[Conversaciones|Conversaciones]]
@@ -10,3 +11,5 @@
   * [[Notificaciones|Notificaciones]]
   * [[Registro|Registro]]
 * [[Manejo de errores|Manejo-de-errores]]
+# Servidor
+# Cliente
