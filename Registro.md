@@ -11,6 +11,9 @@ Nodo relacionado con el registro de un usuario al sistema.
 * `user` : Nombre de usuario
 * `pass` : Contraseña
 
+> El campo `user` debe ser una cadena de caracteres de mayor largo que 0, no debe contener `/` y es case insensitive.
+> El campo `pass` debe ser una cadena de caracteres de mayor largo que 6.
+
 ### Respuesta
 
     HTTP/1.1 201 CREATED
