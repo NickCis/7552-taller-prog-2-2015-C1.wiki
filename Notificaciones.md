@@ -79,9 +79,9 @@ El contenido de `data` es el mismo que el de un [[Mensaje|Usuarios Mensajes#resp
 Este nodo se usará para marcar que las notificaciones llegaron.
 
 ```
-DELETE /notification HTTP/1.1
+DELETE /notification?id=123456789 HTTP/1.1
 Host: {HOST}
-id=123456789
+
 ```
 
 ### Parámetros
