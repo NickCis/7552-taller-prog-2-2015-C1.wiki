@@ -17,7 +17,7 @@ HTTP/1.1 200 OK
 {
   "notifications: [
     {
-      "id": [int] id de la notificacion
+      "id": [string] id de la notificacion
       "type" : [string] Tipo de notificacion
       "time": [epoch] tiempo de la notificacion
       "data": {
@@ -79,18 +79,18 @@ El contenido de `data` es el mismo que el de un [[Mensaje|Usuarios Mensajes#resp
 Este nodo se usará para marcar que las notificaciones llegaron.
 
 ```
-POST /notification HTTP/1.1
+DELETE /notification HTTP/1.1
 Host: {HOST}
-
+id=123456789
 ```
 
 ### Parámetros
-Sin parametros
+* `id`: [string] Especifica hasta que notificacion se recibio (es incluyente).
 
 ### Respuesta
 
 ```
-HTTP/1.1 201 CREATED
+HTTP/1.1 200 OK
 {
   "success": true
 }
