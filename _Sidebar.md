@@ -17,5 +17,5 @@
 
 ## Cliente
 * [[Pantalla Principal]]
-  * [[Conversaciones|Conversaciones]]
+  * [[Conversaciones|Conver]]
   * [[Contactos|Contactos]]
