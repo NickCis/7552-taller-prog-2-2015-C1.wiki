@@ -29,7 +29,7 @@ HTTP/1.1 200 OK
 }
 ```
 
-El orden de la lista de mensajes es en `time` creciente. El primero de la lista es una notificacion cuyo `time` es mayor o igual al segundo y asi sucesivamente. Es decir, las notificaciones van de la más nueva a la más vieja.
+El orden de la lista de mensajes es en `time` creciente. El primero de la lista es una notificacion cuyo `time` es mayor o igual al segundo y asi sucesivamente. Es decir, las notificaciones van de la más vieja a la más nueva.
 
 El `type` representa el tipo de notificacion, el `data` representa la informacion.
 
