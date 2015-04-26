@@ -9,6 +9,7 @@ Las respuestas a la API devolverán los siguientes codigos de estado para inform
 * `403`: Cuando se intenta acceder a contenido que el usuario del ´access_token´ sumistrado no puede ver.
 * `404`: Cuando se intenta acceder a contenido que no existe.
 * `405`: Cuando se hace un pedido a un endpoint con un metodo de HTTP que no corresponde. Por ej: le pedi a un endpoint por `GET` y este no lo implementa.
+* `500`: Error interno del servidor, cualquier tipo de problema que es ageno a los datos del cliente y es causa de problemas internos del servidor.
 
 ## Respuestas de error
 
