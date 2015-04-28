@@ -14,7 +14,13 @@
 * [[Manejo de errores|Manejo-de-errores]]
 
 ## Servidor
-
+* Instrucciones de uso
+  * [[Instalación|Servidor-Instalacion]]
+  * [[Ejecución|Servidor-Ejecucion]]
+* Detalles de implementación
+  * [[DB|Servidor-DB]]
+  * [[HTTP Server|Servidor-HTTP]]
+  * [[Misc|Servidor-Misc]]
 ## Cliente
 * [[Pantalla Principal]]
   * [[Conversaciones|Conver]]
