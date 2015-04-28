@@ -17,9 +17,11 @@
 * Instrucciones de uso
   * [[Instalación|Servidor-Instalacion]]
   * [[Ejecución|Servidor-Ejecucion]]
+  * [[Ejecución Tests|Servidor-Ejecucion-Tests]]
 * Detalles de implementación
   * [[DB|Servidor-DB]]
   * [[HTTP Server|Servidor-HTTP]]
+  * [[Tests|Servidor-Tests]]
   * [[Misc|Servidor-Misc]]
 
 ## Cliente
