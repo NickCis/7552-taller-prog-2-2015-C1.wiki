@@ -2,7 +2,7 @@
 
 ## Rest
 * [[Referencia de la API|Referencia]]
-  * [[Autenticación|Autenticación]]
+  * [[Autenticaci&oacute;n|Autenticación]]
   * [[Conversaciones|Conversaciones]]
   * [[Usuarios|Usuarios]]
     * [[Perfil|Usuarios-Perfil]]
@@ -15,9 +15,9 @@
 
 ## Servidor
 * Instrucciones de uso
-  * [[Instalación|Servidor-Instalacion]]
-  * [[Ejecución|Servidor-Ejecucion]]
-  * [[Ejecución Tests|Servidor-Ejecucion-Tests]]
+  * [[Instalaci&oacute;n|Servidor-Instalacion]]
+  * [[Ejecuci&oacute;n|Servidor-Ejecucion]]
+  * [[Ejecuci&oacute;n Tests|Servidor-Ejecucion-Tests]]
 * Detalles de implementación
   * [[DB|Servidor-DB]]
   * [[HTTP Server|Servidor-HTTP]]
