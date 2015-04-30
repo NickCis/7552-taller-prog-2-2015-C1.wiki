@@ -19,7 +19,7 @@ $ sudo cp -r include/rocksdb /usr/include
 $ sudo install -m755 -D librocksdb.so /usr/lib/librocksdb.so
 $ sudo install -D -m644 LICENSE "/usr/share/licenses/$pkgname/LICENSE"
 ```
-## Instalación
+## Compilaci&oacute;n
 Para instalar el servidor, basta con crear una subcarpeta `build` donde se compilará y utilizar la herramienta CMake.
 ```
 $ mkdir build
