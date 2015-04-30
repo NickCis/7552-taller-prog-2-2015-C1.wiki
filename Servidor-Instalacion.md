@@ -20,7 +20,7 @@ $ sudo install -m755 -D librocksdb.so /usr/lib/librocksdb.so
 $ sudo install -D -m644 LICENSE "/usr/share/licenses/$pkgname/LICENSE"
 ```
 ## Compilaci&oacute;n
-Para instalar el servidor, basta con crear una subcarpeta `build` donde se compilará y utilizar la herramienta CMake.
+Para compilar el servidor, basta con crear una subcarpeta `build` donde se compilará y utilizar la herramienta CMake.
 ```
 $ mkdir build
 $ cd build
