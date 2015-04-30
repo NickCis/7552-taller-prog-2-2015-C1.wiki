@@ -2,7 +2,7 @@
 
 ## Rest
 * [[Referencia de la API|Referencia]]
-  * [[Autenticaci&oacute;n|Autenticación]]
+  * [[Autenticaci&oacute;n|Autenticacion]]
   * [[Conversaciones|Conversaciones]]
   * [[Usuarios|Usuarios]]
     * [[Perfil|Usuarios-Perfil]]
