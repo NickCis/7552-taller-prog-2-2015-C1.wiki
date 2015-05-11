@@ -1,0 +1,2 @@
+## DbManager
+Para la creacion y manejo de las instancias de la db y los column families se usa una clase llamada `DbManager`. Esta instancia las clases correspondiente configurando sus `comparators` y `merge operators`. Y setea los singletons de todas las entidades de la base de datos.
