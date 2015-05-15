@@ -2,7 +2,7 @@ Esta es una lista de los nodos raíz. A traves de estos nodos se puede acceder a
 
 ## Nodos raíz
 
-* `/auth` : [[Autenticación|Autenticación]]
+* `/auth` : [[Autenticación|Autenticacion]]
 * `/conversation` : [[Conversaciones|Conversaciones]]
 * `/user` : [[Usuarios|Usuarios]]
 * `/notification` : [[Notificaciones|Notificaciones]]
