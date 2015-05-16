@@ -7,7 +7,7 @@ Esta es una lista de los nodos raíz. A traves de estos nodos se puede acceder a
 * `/user` : [[Usuarios|Usuarios]]
 * `/notification` : [[Notificaciones|Notificaciones]]
 * `/singup` : [[Registro|Registro]]
-* `/contacts` : [[Contactos|Contactos]]
+* `/contacts` : [[Contacts|Contacts]]
 
 ## Escritura en nodos
 
