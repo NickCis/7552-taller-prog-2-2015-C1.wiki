@@ -11,6 +11,7 @@
     * [[Mensajes|Usuarios-Mensajes]]
   * [[Notificaciones|Notificaciones]]
   * [[Registro|Registro]]
+  * [[Contactos|Contactos]]
 * [[Manejo de errores|Manejo-de-errores]]
 
 ## Servidor
