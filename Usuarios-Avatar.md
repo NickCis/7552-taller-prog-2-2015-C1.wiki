@@ -36,3 +36,8 @@ HTTP/1.1 201 CREATED
   "success": true
 }
 ```
+
+#### Ejemplo
+Se puede probar el upload de imagenes utilizando la herramienta `curl` de la terminal de linux:
+
+    curl -v -F avatar=@<imagen> <server>:<port>/user/<usuario>/avatar?access_token=<access_token>
