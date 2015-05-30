@@ -31,8 +31,8 @@ latitude=22.5&longitude=44.1&name=Casa+de+Juan
 ```
 
 #### Parámetros
-* `latitude`: [number] latitud
-* `longitude`: [number] longitud
+* `latitude`: [number/double] latitud
+* `longitude`: [number/double] longitud
 * `name`: [string] *opcional* Nombre del lugar
 
 ### Respuesta
