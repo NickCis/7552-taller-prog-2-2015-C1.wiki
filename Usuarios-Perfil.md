@@ -20,12 +20,6 @@ HTTP/1.1 200 OK
     "time": [epoch] fecha de actualización
     "text": [string] Texto del estado
   }
-  "checkin": {
-    "time": [epoch] fecha de actualización
-    "latitude": [number] Latitud
-    "longitude": [number] Longitud
-    "name": [string] Nombre del lugar
-  }
 }
 ```
 
