@@ -36,7 +36,9 @@ El `type` representa el tipo de notificacion, el `data` representa la informacio
 Los `type`s posibles son:
 * `message`: Para mensajes
 * `ack`: Para arribo o lectura de mensajes
-* TODO
+* `avatar`: Para cambio de avatar de los usuarios de tu lista de contactos
+* `profile`: Para cambios en la informacion de perfil de los usuarios de tu lista de contactos
+* `checkin`: Para cambios en de checkin de los usuarios de tu lista de contactos
 
 #### `type=message`
 ```
@@ -74,6 +76,57 @@ El contenido de `data` es el mismo que el de un [[Mensaje|Usuarios Mensajes#resp
   }
 }
 ```
+
+### `type=avatar`
+```
+{
+  "id": [int] id de la notificacion
+  "type" : "avatar"
+  "time": [epoch] tiempo de la notificacion
+  "data": {
+    "username": [string] Username del usuario que cambio su avatar
+    "time": [epoch] Fecha del mensaje
+  }
+}
+```
+
+### `type=profile`
+```
+{
+  "id": [int] id de la notificacion
+  "type" : "profile"
+  "time": [epoch] tiempo de la notificacion
+  "data": {
+    "username": [string] Username
+    "nickname": [string] Nombre
+    "online": [bool] Conectado / desconectado
+    "last_activity": [epoch] fecha de última interacción con el servidor
+    "status": {
+      "time": [epoch] fecha de actualización
+      "text": [string] Texto del estado
+    }
+  }
+}
+```
+
+El contenido de `data` es el mismo que el de un [[Perfil|Usuarios Perfil#respuesta]].
+
+### `type=checkin`
+```
+{
+  "id": [int] id de la notificacion
+  "type" : "checkin"
+  "time": [epoch] tiempo de la notificacion
+  "data": {
+    "time": [epoch] fecha de actualización
+    "latitude": [number] Latitud
+    "longitude": [number] Longitud
+    "name": [string] Nombre del lugar
+  }
+}
+```
+
+El contenido de `data` es el mismo que el de un [[Checkin|Usuarios Checkin#respuesta]].
 
 ## Escritura
 Este nodo se usará para marcar que las notificaciones llegaron.
