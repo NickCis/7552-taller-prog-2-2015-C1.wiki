@@ -145,7 +145,7 @@ En un ppcio se mandaran todas las notificaciones no leidas hasta el momento. El 
 
 El servidor respondera con codigo de http `200 (Ok)`, y `Connection Type: text/event-stream`.
 
-Adem&aacute;s, se utilizar&aacute; el header http `Last-Event-ID` para identificar cual es la &uacute;ltima notificaci&oacute;n leida. Este header es opcional, y si el cliente lo envia, el servidor hara un borrado de las notificaciones con id menor o igual.
+Adem&aacute;s, se utilizar&aacute; el header http `Last-Event-ID` para identificar cual es la &uacute;ltima notificaci&oacute;n leida. Este header es opcional, y si el cliente lo envia, el servidor hara un borrado de las notificaciones con id menor o igual. Las notificaciones no se borraran de otra manera que no sea mediante la reconnecci&oacute;n y envio de este header o mediante la forma explicada en la siguiente secci&oacute;n.
 
 Por cada nueva notificaci&oacute;n el servidor enviar&aacute; un nuevo mensaje del tipo descripto en la connecci&oacute;n activa.
 
