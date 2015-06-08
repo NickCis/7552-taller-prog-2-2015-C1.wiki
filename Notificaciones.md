@@ -149,6 +149,16 @@ Adem&aacute;s, se utilizar&aacute; el header http `Last-Event-ID` para identific
 
 Por cada nueva notificaci&oacute;n el servidor enviar&aacute; un nuevo mensaje del tipo descripto en la connecci&oacute;n activa.
 
+### Ejemplo con `curl`
+
+Para especificar el header `Accept: text/event-stream`:
+
+    curl -H "Accept: text/event-stream" http://<ip>:<port>/notification?access_token=<access_token>
+
+Para especificar el header `Last-Event-ID: <id>`
+
+    curl -H "Accept: text/event-stream" -H "Last-Event-ID: <id>" http://<ip>:<port>/notification?access_token=<access_token>
+
 ## Borrado (Delete)
 Este nodo se usará para marcar que las notificaciones llegaron.
 
