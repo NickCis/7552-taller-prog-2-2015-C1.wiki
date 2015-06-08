@@ -1,6 +1,6 @@
 `/notification`
 
-## Lectura
+## Lectura (Pull)
 
 ```
 GET /notification HTTP/1.1
@@ -128,7 +128,28 @@ El contenido de `data` es el mismo que el de un [[Perfil|Usuarios Perfil#respues
 
 El contenido de `data` es el mismo que el de un [[Checkin|Usuarios Checkin#respuesta]].
 
-## Escritura
+## Lectura (Push)
+Se implemento la posbilidad de usar notificaciones push con el protocolo [SSE (Server Sent Events)](https://html.spec.whatwg.org/#server-sent-events).
+
+El cliente debe hacer un request a dicho nodo con el header http `Accept: text/event-stream`, de esta manera el servidor no cerrar&aacute; la conecci&oacute;n.
+
+En un ppcio se mandaran todas las notificaciones no leidas hasta el momento. El formato es siempre la id de la notificaci&oacute;n y despu&eacute;s el json que representa la notificaci&oacute;n:
+
+    id: <id-notificacion>
+    data: <json notificacion>
+
+    id: <id-notificacion>
+    data: <json notificacion>
+
+**Nota:** El json de la notificaci&oacute;n es el descripto en la anterior secci&oacute;n.
+
+El servidor respondera con codigo de http `200 (Ok)`, y `Connection Type: text/event-stream`.
+
+Adem&aacute;s, se utilizar&aacute; el header http `Last-Event-ID` para identificar cual es la &uacute;ltima notificaci&oacute;n leida. Este header es opcional, y si el cliente lo envia, el servidor hara un borrado de las notificaciones con id menor o igual.
+
+Por cada nueva notificaci&oacute;n el servidor enviar&aacute; un nuevo mensaje del tipo descripto en la connecci&oacute;n activa.
+
+## Borrado (Delete)
 Este nodo se usará para marcar que las notificaciones llegaron.
 
 ```
