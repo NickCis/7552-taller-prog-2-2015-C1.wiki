@@ -66,3 +66,62 @@ HTTP/1.1 201 CREATED
   "time": [epoch] Fecha del mensaje
 }
 ```
+
+# ACK (read / arrived)
+
+## Arrived
+`/user/{user-name}/messages/arrived`
+
+Marca un mensaje como si llego a destino.
+
+```
+POST /user/{user-name}/messages/arrived HTTP/1.1
+Host: {HOST}
+
+id[]={message-id}&id[]={message-id}
+```
+
+### Parámetros
+* `id[]`: [Array de string] Ids de mensaje
+
+### Respuesta
+```
+HTTP/1.1 201 CREATED
+{
+  "messages": [
+     {
+        "id": [string] Id mensaje
+        "arrived": [epoch] tiempo en que el fue recibido
+     }, ...
+  ]
+}
+```
+
+## Read
+`/user/{user-name}/messages/read`
+
+Marca un mensaje como si fue leido. Esto marca automaticamente que el mensaje fue leido.
+
+```
+POST /user/{user-name}/messages/read HTTP/1.1
+Host: {HOST}
+
+id[]={message-id}&id[]={message-id}
+```
+
+### Parámetros
+* `id[]`: [Array de string] Ids de mensaje
+
+### Respuesta
+```
+HTTP/1.1 201 CREATED
+{
+  "messages": [
+     {
+        "id": [string] Id mensaje
+        "arrived": [epoch] tiempo en que el fue recibido
+        "read": [epoch] tiempo en que el fue leido
+     }, ...
+  ]
+}
+```
