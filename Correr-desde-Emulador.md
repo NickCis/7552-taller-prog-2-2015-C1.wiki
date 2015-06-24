@@ -5,6 +5,12 @@ $ android update project -p . --target android-17 --subprojects
 $ ant debug
 $ adb devices
 $ adb install ./bin/LoginActivity-debug.apk
+$ adb shell am start -n whatsapp.client/whatsapp.client.LoginActivity
+```
+
+## Desinstalar
+```
+$ adb uninstall whatsapp.client
 ```
 
 ## Log de android
