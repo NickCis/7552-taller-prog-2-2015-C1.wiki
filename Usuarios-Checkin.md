@@ -16,6 +16,7 @@ HTTP/1.1 200 OK
   "latitude": [number] Latitud
   "longitude": [number] Longitud
   "name": [string] Nombre del lugar
+  "username": [string] Nombre de usuario
 }
 ```
 
