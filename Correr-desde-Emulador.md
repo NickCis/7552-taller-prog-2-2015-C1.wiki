@@ -11,3 +11,6 @@ $ adb install ./bin/LoginActivity-debug.apk
 ```
 $ adb logcat
 ```
+
+## Usando un device fisico
+Si se conecta un device por usb, se le activa el modo desarrollador y el modo debug por usb. Se pueden usar los comandos anteriores agregandole el flag `-d`.
