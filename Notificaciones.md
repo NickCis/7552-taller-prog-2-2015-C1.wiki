@@ -122,6 +122,7 @@ El contenido de `data` es el mismo que el de un [[Perfil|Usuarios Perfil#respues
     "latitude": [number] Latitud
     "longitude": [number] Longitud
     "name": [string] Nombre del lugar
+    "username": [string] Nombre de usuario
   }
 }
 ```
