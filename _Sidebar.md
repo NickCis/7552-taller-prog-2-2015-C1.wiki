@@ -12,7 +12,7 @@
   * [[Notificaciones|Notificaciones]]
   * [[Registro|Registro]]
   * [[Contacts|Contacts]]
-  * [[Difuci&oacute;n|Difucion]]
+  * [[Difusi&oacute;n|Difusion]]
 * [[Manejo de errores|Manejo-de-errores]]
 
 ## Servidor
