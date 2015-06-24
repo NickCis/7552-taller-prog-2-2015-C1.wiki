@@ -33,6 +33,7 @@
   * [[Misc|Servidor-Misc]]
 
 ## Cliente
+* [[Correr desde Emulador|Correr-desde-Emulador]]
 * [[Pantalla Principal]]
   * [[Conversaciones|Conver]]
   * [[Contactos|Contactos]]
