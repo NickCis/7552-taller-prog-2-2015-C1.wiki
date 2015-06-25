@@ -1,8 +1,11 @@
+# Test unitarios (en C++)
+Son tests unitarios hechos con la herramienta [Catch](https://github.com/philsquared/Catch). Se encuentran bajo la carpeta `server/test/`.
+
 ## Compilación de test
 ```
-$ mkdir test_build
-$ cd test_build
-$ cmake ../server/test
+$ mkdir server/test_build
+$ cd server/test_build
+$ cmake ../test
 $ make
 ```
 
@@ -45,4 +48,22 @@ $ ./not_found_node
 ===============================================================================
 All tests passed (5 assertions in 1 test case)
 
+```
+
+# Test de la API Rest
+
+Son tests de integraci&oacute;n que prueban al servidor corriendo haciendole requests HTTP. Para correrlos es necesario instalar las dependecias opcionales:
+* [NodeJs](nodejs.org)
+* [Mocha](http://mochajs.org/): `npm install -g mocha`
+
+## Ejecucion
+Se debe tener el servidor compilado para poder correr estos tests.
+```
+$ mkdir server/build
+$ cd server/build
+$ cmake -DCHECK_COVERAGE=ON ../
+$ make
+$ cd ../test_rest
+$ npm install
+$ ./run.sh
 ```
