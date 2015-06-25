@@ -2,7 +2,7 @@
 
 ## Mensajes
 
-Utiliza `DbComparator` y una `Column Family` propia.
+Utiliza `DbReverseComparator` y una `Column Family` propia.
 
 Ademas el valor cuyo indice es `<nombre de usuario menor>/<nombre de usuario mayor>/` guarda el id del ultimo mensaje.
 
