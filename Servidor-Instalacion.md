@@ -35,7 +35,6 @@ $ make
 ```
 
 ## Instalaci&oacute;n
-Estando en la carpeta `build`.
 ```
 $ mkdir server/build
 $ cd server/build
