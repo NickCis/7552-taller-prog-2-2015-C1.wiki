@@ -1,7 +1,10 @@
 ## Dependencias
 * CMake: `CMake >= 2.9`
 * GCC: `gcc >= 4.7`, hay que tener soporte de C++11
-* [Rocksdb](https://github.com/facebook/rocksdb/blob/master/INSTALL.md): `rocksdb >= 3.9`. 
+* [Rocksdb](https://github.com/facebook/rocksdb/blob/master/INSTALL.md): `rocksdb >= 3.9`.
+
+### Opcionales
+* OpenSSL: para uso del protocolo `https`
 
 ### Rocksdb
 Rocksdb debe estar compilado como `shared library` y debe estar estar instalado en el sistema.
@@ -22,8 +25,20 @@ $ sudo install -D -m644 LICENSE "/usr/share/licenses/$pkgname/LICENSE"
 ## Compilaci&oacute;n
 Para compilar el servidor, basta con crear una subcarpeta `build` donde se compilará y utilizar la herramienta CMake.
 ```
-$ mkdir build
-$ cd build
-$ cmake ../server
+$ mkdir server/build
+$ cd server/build
+$ cmake ../
 $ make
 ```
+
+## Instalaci&oacute;n
+Estando en la carpeta `build`.
+```
+$ mkdir server/build
+$ cd server/build
+$ cmake -DCMAKE_INSTALL_PREFIX:PATH=<prefix> ../ 
+$ make all install
+$ make install
+```
+
+**Nota**: el flag del CMake `-DCMAKE_INSTALL_PREFIX:PATH=<prefix>` es opcional y solo sirve para cambiar donde se instalar&aacute; la aplicaci&oaacute;n. `<prefix>` es la carpeta, por defecto se usa `/usr/local`
