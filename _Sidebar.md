@@ -30,8 +30,6 @@
     * [[Notificaciones|Servidor-Notification]]
     * [[Contact List|Servidor-Contact-List]]
   * [[HTTP Server|Servidor-HTTP]]
-  * [[Tests|Servidor-Tests]]
-  * [[Misc|Servidor-Misc]]
 
 ## Cliente
 * [[Correr desde Emulador|Correr-desde-Emulador]]
