@@ -44,4 +44,4 @@ $ make all install
 $ make install
 ```
 
-**Nota**: el flag del CMake `-DCMAKE_INSTALL_PREFIX:PATH=<prefix>` es opcional y solo sirve para cambiar donde se instalar&aacute; la aplicaci&oaacute;n. `<prefix>` es la carpeta, por defecto se usa `/usr/local`
+**Nota**: el flag del CMake `-DCMAKE_INSTALL_PREFIX:PATH=<prefix>` es opcional y solo sirve para cambiar donde se instalar&aacute; la aplicaci&oacute;n. `<prefix>` es la carpeta, por defecto se usa `/usr/local`
