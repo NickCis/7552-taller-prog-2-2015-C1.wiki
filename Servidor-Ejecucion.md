@@ -6,4 +6,5 @@ Usage: ./server [OPTION]
   -L, --log-level=level         Especificar nivel de log (error, warn, info, debug) [default: debug]
   -t, --threads=num             Cantidad de threads [default: 1]
   -d, --db-path=level           Path de la base de datos [default: /tmp/test_db]
+  -s, --ssl=file                Path del certificado ssl. Si es vacio no se usara [default: ]
 ```
