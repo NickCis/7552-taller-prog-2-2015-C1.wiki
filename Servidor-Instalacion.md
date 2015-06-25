@@ -5,6 +5,9 @@
 
 ### Opcionales
 * OpenSSL: para uso del protocolo `https`
+* [NodeJs](https://nodejs.org/): para test de la api REST
+  * [Mocha](http://mochajs.org/)
+  * [Chakram](http://dareid.github.io/chakram/)
 
 ### Rocksdb
 Rocksdb debe estar compilado como `shared library` y debe estar estar instalado en el sistema.
